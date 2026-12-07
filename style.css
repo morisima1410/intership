@@ -1,0 +1,83 @@
+
+/* Body */
+body {
+    background-color: rgb(45, 54, 57);
+    font-family: Arial;
+}
+
+/* Heading */
+h1 {
+    color: blue;
+    text-align: center;
+}
+
+h2 {
+    color: darkblue;
+}
+
+/* Paragraph */
+p {
+    color: black;
+    font-size: 18px;
+    
+}
+
+/* Text Formatting */
+b {
+    color: red;
+}
+
+i {
+    color: green;
+}
+
+mark {
+    background-color: yellow;
+}
+
+strong {
+    color: blue;
+}
+
+/* Link */
+a {
+    color: red;
+}
+
+/* Image */
+img {
+    width: 150px;
+    height: 150px;
+}
+
+/* Lists */
+ul {
+    color: green;
+}
+
+ol {
+    color: blue;
+}
+
+dl {
+    color: brown;
+}
+
+dt {
+    font-weight: bold;
+}
+
+/* Table */
+table {
+    border: 1px solid black;
+    width: 50%;
+}
+
+th {
+    background-color: gray;
+    color: white;
+}
+
+td {
+    text-align: center;
+}
