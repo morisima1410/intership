@@ -61,23 +61,49 @@
 # print(len(str1))
 
 # str3="PyTHon"
-# print(str3.lower())
-# print(str3.upper())
+# # print(str3.lower())
+# # print(str3.upper())
 
-# str4="java is object orientend java"
-# print(str4.find("is"))
-# print(str4.find("object"))
-# print(str4.index("is"))
+# # str4="java is object orientend java"
+# # print(str4.find("is"))
+# # print(str4.find("object"))
+# # print(str4.index("is"))
 
-# str5=str4.replace("java","python")
-# print(str4)
-# print(str5)
+# # str5=str4.replace("java","python")
+# # print(str4)
+# # print(str5)
 
-s1="python"
-s2="python@1234*"
-s3="123456789"
-print(s1.isalnum())
-print(s2.isalnum())
-print(s3.isdigit())
+# s1="python"
+# s2="python@1234*"
+# s3="123456789"
+# print(s1.isalnum())
+# print(s2.isalnum())
+# print(s3.isdigit())
 
 
+l1=[10,20,30,"hello","world"]
+l2=['sima',19,'surendnagar',2.5,35,50,90,80]
+# print(l2)
+# print(type(l2))
+
+
+# print(l1+l2)
+# print(l2*5)
+# print(l2[3])
+# print(l2[1:4])
+# print(l2[-3:-1])
+# print("hello" in l1)
+# print("sima" not in l1)
+# l2[3:5]=["java","python"]
+# print(l2)
+# del l2[3]
+# print(l2)
+# del l2[2:5]
+# print(l2)
+# print("loops")
+# for i in l2:
+#     print(i)
+
+print(len(l1))
+l3=[10,20,30]
+print(sum(l3))
